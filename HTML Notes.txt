@@ -1,0 +1,90 @@
+
+
+---- Date : 5/12/26
+  
+
+
+
+-----> HTML : Hypertext markup Language 
+  
+    --- used in the web development  
+    --- It helps  the developer to create   webpages  
+
+----> Which gives the structure to a web page  , Display the content over the page  
+    
+    --- for developers html is the base 
+    --- Htmls is easy to understand  
+    --- light weight code 
+    --- Supports multimedia -- images , videos , audios  
+    --- it supports CSS 
+    --- it supports JS  
+    --- User friendly language 
+    --- easy to understand 
+
+
+Note  :  HTML is not a programming language it is only a Markuplanguage  
+  
+     ---> Programming language means set of instructions and  writing some condition to perform actions  
+    
+      
+---> HTML Structure : In HTML everything is  treated as tags  
+    
+       <> </>  --- Angualr brackets 
+         
+    <> -- open tag , </> -- closed tag  
+      
+
+ <!DOCTYPE html>  --- it is telling the browser this page follows HTML Standards / HTML 
+
+ <html>  -- Entry gate -- root element this is where the we gonna start 
+
+   <head>   -- Store the internal information about the page 
+     <title></title>  --- it's gonna add the browser tab name 
+   </head>
+
+   <body>         --- Whatever the things that are populated on the screen those are defiend here 
+   </body>
+
+</html>  --- Exit gate - end of root
+  
+    
+    
+----> The html code is written in a file that is stored with .html extenstion 
+
+
+
+-----> HTML Tags  
+   
+     
+  --- Heading : Which displays different headings on the we page  
+       
+       h1 to h6 
+
+ HTML element -- providing the complete meaning about the tag 
+
+       <h1> Content </h1> ---- H1 element (Html element)
+        -----------
+
+        -------
+        -----
+        <h6> Content </h6>
+
+
+
+  --- Comments in HTML : which helps the developer to understand the each line in details 
+     
+      <!--  write the details here   -->
+
+
+   --- paragraph : Which helps the developer to display the paragraph on the webpage  
+      
+        <p> here write the content</p>
+
+
+
+
+
+
+
+
+    

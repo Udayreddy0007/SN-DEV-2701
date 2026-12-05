@@ -1,0 +1,65 @@
+—---> Date : 5/11/26 
+      
+       —>  SN- Development Overview / Scripting  
+            
+              —> Admin – Configuration , Development – Customization 
+            
+          1 . Client side Development  – onLoad , onChange , onSubmit , onCelledit , UI     Policies
+           2 . Server side Development  –  GlideApis - Glide record , Glide Aggregate 
+                         
+                     Business Rules – Before , After , Async , Display- g_scratchpad(Glideobject)
+               
+                     Advance - Scriptinclude and Glide Ajax  
+
+
+
+
+—-----> Foundation  — Prerequisites are  
+            
+        HTML , CSS , Javascript — Intermediate
+
+
+         HTML  - Intro  , HTML Tags - heading , img , anchor , paragraph , form , Table , List 
+          
+          CSS  — Intro , Properties - color ,  background - color , border , text-alignment  
+          
+            JS – Intro , Data and  data types , variables , keywords , Conditional statements , looping statements , Arrays , Notification keywords , Functions , methods , Objects 
+
+
+
+
+—---> HTML + CSS + JS = Website 
+   
+     
+—--> HTML : Giving the Structure to the webpage and displaying the content over the page
+                
+         Ex :  Building an house using a sketch 
+                 
+—--> CSS : Styling the page 
+           Ex : painting the  house , adding the window , Size of each room   
+
+ —-> JS : Making the webpages user interactive   
+         
+         Ex : Adding electricity to the house 
+        
+
+
+
+—--> We need an Environment where we can practice HTML , CSS , JS 
+            
+                –  using an IDE(Integrated Development Environment ) 
+            
+          – VS Code – Visual studio code 
+     
+          —---> Steps to setup the IDE  
+             
+          1 . Open  a browser search for VS Code Download 
+                       
+                      https://code.visualstudio.com/download  
+             
+          2 . Choose your Operating System   and finish the download 
+         
+          3 . Check whether the application is downloaded or not 
+           
+          4 . Open it and start doing the things  
+    
