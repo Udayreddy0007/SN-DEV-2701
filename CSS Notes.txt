@@ -1,0 +1,38 @@
+
+----> Date : 06/12/26 
+
+  --- CSS : Cascading stylesheet 
+      
+       -- It's basically used for decorating the page , like applying the colors  , adding background colors , 
+                
+            changing the positions 
+
+    --- Whatever the things we are  going to use we call it as Properties 
+
+    -- Properties : 
+      
+       -- color : this is used to change the font color  
+       -- background-color : this is used to change the background color of the element 
+       -- text-align : this property is used to align the thing in center , right , left
+
+---> CSS can be written in 3  ways 
+
+
+1 . Inline CSS :   The styling is decalred inside the HTML Open tag  
+
+        Syntax  : 
+
+          <h1 style = "property:value"> Welcome to CSS </h1> 
+
+2 . Internal CSS : The css is declared inside the HTML Head tag   
+      
+      Syntax  : 
+                
+                <style>
+                          body{
+
+                              propertyname:value;
+                          }
+                <style>
+
+3 . External CSS :

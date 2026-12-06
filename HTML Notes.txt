@@ -82,8 +82,73 @@ Note  :  HTML is not a programming language it is only a Markuplanguage
 
 
 
+-------> Date  : 06/12/26
 
 
+    ---> Anchor tag --- Which allow us to create a hyperlink 
+      
+        <a href="link should be pasted here">Link text</a>
+
+         href = hyper reference (Destination link should be treated as Value) 
+
+         HTML Attribute --- which gives additional information about a tag 
+
+
+  ----> Image tag -- Which will allow us to display the images on the web page 
+         
+        
+        <img src ="image address or source " alt="Image name" >
+
+        src = from where you are getting the image
+
+
+  -----> br tag -- break the line tag used to move the things to the next line
+
+
+
+------> Creating a table using HTML 
+
+   <table border="2"> --- border is adding the layout for the table 
+    
+    <tr></tr> --- used to create a row table row 
+    <th></th> --- table header tags used to create column 
+    <td></td>  --- The values for the columns added using this table data tag
+
+   <table>
+
+
+
+------> Creating a list using HTML     
+           
+     1. Ordered List : When you want to display set of thing on the webpage along with sequence we use it 
+              
+              <ol>   -- gives ordered list structure
+                    <li></li>  -- list items (This tag is used to display  the things in the list)
+              </ol>
+      
+     2. Unordered List : When you want to display set of thing on the webpage  without sequence we use it 
+              
+              <ul> -- Gives the Unordered List structure
+                        <li></li> -- List items
+              </ul>
+
+
+
+-------> Creating a form in HTML 
+
+  Generally form contains fields different types of fields     
+    
+    Choices , Buttons , check boxs
+
+
+  <form>
+    
+    <label>Label name of the field</label> --- used to display the particular field (label name)
+
+    <input type="text" > --- We use it to create a field  adn type of  the field is text
+    <button type="Submit">button name<button>  -- We use this tage to create a button on the form          
+    
+  </form>
 
 
 
