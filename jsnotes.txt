@@ -1,0 +1,116 @@
+----> Date : 12/12/26
+
+-----> Javascript : Javascript is used to make the webpages interactive 
+    
+    ---> It is a programming language --- set of instruction  or conditions written and when it matches
+           perform some actions 
+            
+     ---> its used for both client side and server side 
+
+
+-----> form validation , password validation , button events 
+
+
+----> How this JS  is used on the SN ? 
+          
+
+        --- To write the business logics  and managing the behaviour , processing the data  , frtching the data 
+          we gonna use JS  
+
+
+
+    ----> Features : 
+       
+        -- lighweight language 
+        -- it is a platform independent language 
+        -- it support object - oriented language 
+        -- it runs on both server side and client side 
+
+
+-----> it can be written in two ways 
+
+1. internal js : inside the html body we write js using <script></script>
+
+
+2. external js : we  decalre js in a seperate file and that file must be saved with .js extention  
+                then we link that file inside the html body using the script tag
+
+
+
+----> What is data ?  
+      
+    ---> Collection of information  we call it as data 
+
+    name  uday   , phone no , address , empy id 
+
+
+    ----> Data types :  there are 4 types in JS 
+
+       
+1. String : Combination of character  , characters and numbers 
+   
+        the data must be decalred within the "" or ''
+
+ex : 
+   name = "uday" , name = uday 
+               
+    employee id = "EMP143"
+
+2. number : the data is in the form of number 
+   
+      ex : phone no : 9323252525
+
+3. decimal : if a number as 2 percision value we call it as number data type  
+     
+        ex : percentage = 98.99 
+
+4. boolean(True/false) : it will check the conditions 
+
+     ex : He / She is 18 years  and eligible to vote - true 
+          He / She   is 16 years and major -- false 
+
+     0-true , 1 - false   
+
+
+
+-----> printing statement in JS  
+         
+         console.log();
+
+
+------> Variable in Js : it is a container which stores  different  type of data 
+                                or 
+                data is stored under a name we call it as variable 
+
+        ex :  name = "Uday";
+            employeeName = "Uday";
+            marks = 90 -- marks is a variable name and 90 is number data
+
+
+  --- Variable naming rules  
+
+  1 . if a  variable name starts with  _ or $ or character we consider it as variable name 
+    
+       ex :  _name , $name , name , name_ , na_me 
+
+ 2 . if a variable name starts with number  / if a name contain spaces /  if a name contains special symbols
+           except ($ , -) we dont consider that name as variable name 
+
+        ex : 1name , n1ame , na me , n^ame , n$ame 
+
+3 . A variable name cannot be a pridefined keyword 
+    
+      ex :  for , if , let , count ...
+
+ 4 . JS is a case sensitive language  
+
+     ex : name , Name
+
+
+5 . JS use camelCase method for naming convention 
+
+     ex :  
+          studentName = "Uday"; 
+
+
+

@@ -35,4 +35,10 @@
                           }
                 <style>
 
-3 . External CSS :
+3 . External CSS  : We write styles inside a file and that style sheet is linked with page 
+                 
+            <head>    
+            <link rel = "stylesheet" href="cssfilename">
+            </head>
+          
+      ----> Whenever your writing the css inside a file make sure that is saved with .css extention 
