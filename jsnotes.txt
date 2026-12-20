@@ -112,5 +112,176 @@ ex :
      ex :  
           studentName = "Uday"; 
 
+     
+
+----> Variable keywords  :  
+   
+
+     Note : the syntax of defining the variable 
+            
+            variableKeyword   varaibleName = data;
+
+     there are 3 types of variables keywords
+
+
+     1 . let keyword : it is  a block scope varaible keyword 
+                        allows us to update the value  and redeclaration is not possible 
+
+
+     2 . const keyword : it is a block scope varaible keyword 
+                            redeclaration and updation is not possible 
+
+
+     3 . var keyword :  it is a global scope varaible it allows the user to redecalre and reupdate the variable          
+
+        
+        Note : we are going var in the most cases 
+
+
+
+
+-----> Operators  :  symbols that are used to perform calculations , condition checking 
+
+   
+   Note : comments are declared like this //
+
+     1. Arithematic operators : are used to perform addition , substraction , division , modulo , multiplication 
+
+        (+ , - , * , / , %)
+
+     2. compound assignment operator : combiantion of arithematic and assignment 
+
+       (+= , -= , *= , /= , %= , **)
+
+     3. assignment operator : that we used to check the conditions 
+       
+         (== , === , < , > ,<= , >= , !=)
+
+
+              == :used for comparing the two value 
+
+              === : used for exact comparison here it gonna check datatype of the two variables 
+
+              
+
+     4. logical operator  : mostly used for  conditonal check 
+
+               &&-- AND  - if both conditions are true then only  the output is true 
+                       
+               ||  -- OR  -  if any one condition is true then the the output is true 
+               
+                ! -- NOT  - if the condition is true we are intentionally making  it as false 
+                                if the condition is false making it as true 
+                 
+
+     5. increment / decrement  : 
+
+          (++) -- adding +1 to the orginal value 
+
+       (--)  -- substracting -1 from the original value  
+
+
+-------> Conditional statements   :  A block of code is executed when the condition is true
+
+                 {
+                     // true statement 
+                 }
+
+      
+      1. if  statement  : When the condition is true then only the block is exectued  
+
+              syntax :  
+
+                           decalre variable  |
+
+                           if(condition){
+
+                                  // true statement 
+                           } 
+ 
+      
+      2. if else statement : When the condition is not true then a default block statement is executed  
+                    
+
+                    syntax : 
+                          
+                             if(condition){
+
+                                  // true statement 
+                             }
+                             else{
+
+                                // default statement 
+                             }
+
+      3. else if statement :  
+              
+                   syntax  :   
+                               if( true conditions){
+
+                                   // true statement
+                               }
+                               else if(false conditions  ){
+                                   // false statement 
+
+
+                               }
+                               else {
+
+                                   // default statement 
+                               }
+
+      4. nested else if : Multiple else if can be written 
+        
+             Syntax : 
+             
+                     if( true conditions){
+
+                                   // true statement
+                               }
+                               else if(false conditions  ){
+                                   // false statement 
+
+
+                               }
+                                else if(false conditions  ){
+                                   // false statement 
+
+
+                               }
+                                else if(false conditions  ){
+                                   // false statement 
+
+
+                               }
+                                else if(false conditions  ){
+                                   // false statement 
+
+
+                               }
+
+                               else {
+
+                                   // default statement 
+                               }
+
+      5. nested if  :  multiple true block can be written 
+
+            
+            syntax :  
+              
+                  
+                  if(cond1){
+
+
+                  }
+                  if(cond2)
+                  {
+
+                  }
+                  if(cond3){
+                    
+                  }
+
 
 
