@@ -285,3 +285,190 @@ ex :
 
 
 
+-----> Date : 26/12/26
+
+  
+       ----> Looping control statements :
+
+             -- we iterate a statement multiple times until the condition true 
+
+
+
+-----> in javascript we have 3 types 
+
+
+  
+  1. For loop : first condition is checked next the loop is iterated 
+
+         syntax :  
+                      
+                 
+                 i=0;(intial value) i is called as iterative variable 
+                 i<=5; condition statement 
+                 i++ --- increment value 
+                     
+                     var i = 0;
+                      for( var  i=0; i<=5; i++){
+
+                              //output statement 
+                      }
+
+  2. while loop  : condition is checked and then the program is executed 
+
+               
+               syntax  :  
+
+
+                var i = 0;
+                while (i<=5) {
+
+                    // statement ;
+                    i++;
+               }
+
+  3 . Do while loop : here first the program is executed at the condition  is checked 
+                      
+              syntax :
+                           
+                          var i =0;
+
+                          do{
+
+                            // statement 
+                            i++;
+                          }
+                          while(i<=5);
+
+
+
+----> Array in javascript  :  Storing multiple values of same datatype in a single variable name we call it as an array 
+        
+         
+         ----- array symbol is [] -- square brackets 
+
+
+     array declaration   
+        
+        var ArrayName = {multiple information of same datatype };
+
+ex :  
+              var cities = ["HYD" , "AP" , "UP" , "MP" , "RJ" , "MH"]; 
+                         
+         Array indexes      =  0        1      2     3       4      5
+              
+              ---- array length is 6 -- total no of values inside an city array 
+
+        ---- indexes : which gives the location of a vlaue inside an array 
+
+       ---- array.length to find the no of values inside an array 
+
+ ---- want to  access HYD 
+
+          console.log(cities[0]);   // HYD
+
+
+    
+
+
+
+------> Functions in JS :    it is  resuable block of code which can decalred once and re used whenever it is needed 
+             
+
+      ---- function without parameter (inputs/ variables) : it peform some action but doesnt return value 
+
+         syntax :   
+              
+                function functionName (){
+
+                        
+                        // output statement   // void method it does only action 
+                        
+                }
+
+                functionName();
+
+        
+    
+    ---- function with parameters (variable) : will retrun some value 
+
+            syntax :  
+
+                 function functionName(var1 , var2){
+
+                                
+                                return  --- method (perform some action and return some value )
+
+                 }    
+
+                 functionName(arg1 , arg2);               
+
+
+
+    
+
+     ---- What is a class ?  
+
+           --- it is a blueprint 
+
+--- what is an object ? 
+ 
+    -- an instance of class 
+    
+    -- real world thing 
+
+    object syntax :  
+         
+          var objectName = {
+
+                 properties : value ;
+
+          }
+
+          console.log(objectname.propertyname);
+
+ 
+
+ ----> Object vs function 
+
+ ---- when a function is declared inside a function it is treated as a method 
+
+
+      syntax  : 
+         
+          var objectName = {
+
+            properties:value,
+
+            methodname: function(){
+
+                console.log(this.property);
+            }  
+     }
+
+     objectname.methodname();
+
+
+     Note : this keyword refers to object name 
+
+
+    
+
+    ------> Notification keywords : 
+
+
+      there are three keywords 
+
+      1.alert : which populate a pop up over the webpage 
+
+         alert("Write the message that you want to populate over the page ");
+
+     2 . confirm : which populates a pop up over the page either you can accept or reject 
+       
+              cofirm("Write the messege here");
+
+     3 . prompt : it displays a dialog box over the page and ask the user to provide some information 
+                 
+            var name = prompt("What is your name");
+            console.log(name);
+             
+            
